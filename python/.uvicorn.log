@@ -1,0 +1,14 @@
+INFO:     127.0.0.1:8876 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /posts?skip=0&limit=10 HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:9189 - "GET /posts/?skip=0&limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7850 - "GET /posts HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:7850 - "GET /posts/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7924 - "GET /posts?skip=0&limit=100 HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:7924 - "GET /posts/?skip=0&limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7938 - "GET /posts?skip=0&limit=100 HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:7938 - "GET /posts/?skip=0&limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7938 - "GET /posts?skip=0&limit=10 HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:7938 - "GET /posts/?skip=0&limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7938 - "GET /posts/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7938 - "GET /posts?skip=0&limit=10 HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:7938 - "GET /posts/?skip=0&limit=10 HTTP/1.1" 200 OK

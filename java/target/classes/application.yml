@@ -1,0 +1,32 @@
+server:
+  # 与 FastAPI 版保持一致（8000），前端默认 baseURL 即 8000，无需改 env 即可直连
+  port: 8000
+
+spring:
+  application:
+    name: mini-blog-api
+  # MySQL 数据源配置（对应 FastAPI 版 db.py 的 engine）
+  # 账号密码通过环境变量注入，避免明文硬编码；默认 root/root
+  datasource:
+    url: jdbc:mysql://localhost:3306/blog?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:root}
+    # 本机 MySQL 的 root 为无密码，故默认留空；如有密码请用 DB_PASSWORD 环境变量覆盖
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  # JPA / Hibernate：开发期自动建表（等价于 FastAPI 版 Base.metadata.create_all）
+  # 生产环境应改用 Flyway / Liquibase 迁移脚本
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+# 对应 FastAPI 版 /docs 的 Swagger 文档
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
